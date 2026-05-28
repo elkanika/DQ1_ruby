@@ -5,8 +5,6 @@ module Game
     # Actúa como la RAM principal de nuestro juego.
     # Almacena el estado global que debe persistir entre cambios de mapa/batallas.
     class Session
-      @instance = new
-
       attr_accessor :hero
 
       def initialize
@@ -14,36 +12,37 @@ module Game
       end
 
       def self.instance
-        @instance
+        @instance ||= new
       end
       
       def self.hero
-        @instance.hero
+        instance.hero
       end
 
       # Serializa el estado del héroe a un archivo JSON
       def self.save_game
+        h = hero
         data = {
-          name: @instance.hero.name,
-          level: @instance.hero.level,
-          hp: @instance.hero.hp,
-          max_hp: @instance.hero.max_hp,
-          mp: @instance.hero.mp,
-          max_mp: @instance.hero.max_mp,
-          strength: @instance.hero.strength,
-          agility: @instance.hero.agility,
-          attack: @instance.hero.attack,
-          defense: @instance.hero.defense,
-          experience: @instance.hero.experience,
-          gold: @instance.hero.gold,
-          keys: @instance.hero.keys,
-          herbs: @instance.hero.herbs,
-          inventory: @instance.hero.inventory,
-          weapon: @instance.hero.weapon,
-          armor: @instance.hero.armor,
-          shield: @instance.hero.shield,
-          spells_byte: @instance.hero.spells_byte,
-          quest_byte: @instance.hero.quest_byte
+          name: h.name,
+          level: h.level,
+          hp: h.hp,
+          max_hp: h.max_hp,
+          mp: h.mp,
+          max_mp: h.max_mp,
+          strength: h.strength,
+          agility: h.agility,
+          attack: h.attack,
+          defense: h.defense,
+          experience: h.experience,
+          gold: h.gold,
+          keys: h.keys,
+          herbs: h.herbs,
+          inventory: h.inventory,
+          weapon: h.weapon,
+          armor: h.armor,
+          shield: h.shield,
+          spells_byte: h.spells_byte,
+          quest_byte: h.quest_byte
         }
         
         Dir.mkdir('save') unless Dir.exist?('save')
@@ -58,7 +57,7 @@ module Game
         file = File.read('save/adventure_log.json')
         data = JSON.parse(file)
         
-        h = @instance.hero
+        h = hero
         h.name = data['name']
         h.level = data['level']
         h.hp = data['hp']
