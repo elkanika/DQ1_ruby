@@ -26,10 +26,11 @@ Repositorio oficial: [https://github.com/elkanika/DQ1_ruby](https://github.com/e
 Para correr este proyecto necesitas:
 1.  **Ruby** instalado en tu sistema (probado en Ruby 3.x y 4.0.x).
 2.  Gema **Gosu** (abstracción de SDL2 y OpenGL).
+3.  Gema **Bundler** para gestionar dependencias.
 
 Instalación de dependencias:
 ```bash
-gem install gosu
+bundle install
 ```
 
 ## 🚀 Cómo Jugar / Ejecutar el Motor
@@ -44,6 +45,26 @@ ruby main.rb
 *   **Flechas direccionales:** Mover al Héroe por el mundo / Navegar por menús.
 *   **Espacio, Z, Enter o Return:** Acción principal / Abrir menú de comandos / Avanzar diálogo.
 *   **Escape o X:** Cancelar / Retroceder en los menús / Cerrar el juego en la pantalla de título.
+*   **F3:** Activar/Desactivar **Modo Debug** (Muestra FPS, Coordenadas del Hero y Cámara).
+
+## 🧪 Pruebas Unitarias (Testing)
+
+Este proyecto utiliza **Minitest** para asegurar la integridad de la lógica del juego. Las pruebas cubren el sistema de Level Up, el motor de texto y los límites del inventario.
+
+Para ejecutar todos los tests:
+```bash
+ruby test/unit/hero_test.rb
+ruby test/unit/text_parser_test.rb
+```
+(O puedes usar un rake task si se implementa en el futuro).
+
+## 🐞 Depuración (Debugging)
+
+El motor incluye el módulo `DebugManager` para facilitar el desarrollo:
+*   Visualización en tiempo real de la posición en la grilla.
+*   Seguimiento de la posición de la cámara.
+*   Contador de FPS.
+*   Integración con la gema `debug` para breakpoints (usa `binding.break` en cualquier parte del código).
 
 ## 🛠️ Estructura del Código
 

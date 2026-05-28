@@ -3,6 +3,7 @@ require 'gosu'
 # Carga de la arquitectura base del motor
 require_relative 'lib/engine/core/asset_manager'
 require_relative 'lib/engine/core/audio_manager'
+require_relative 'lib/engine/core/debug_manager'
 require_relative 'lib/engine/game_state'
 require_relative 'lib/engine/graphics/camera'
 require_relative 'lib/engine/graphics/fade_transition_state'
@@ -58,10 +59,22 @@ class DragonQuestGame < Gosu::Window
 
   def draw
     @state_manager.draw
+    
+    # Debug Overlay (siempre arriba de todo si está activo)
+    if Engine::Core::DebugManager.enabled?
+      current_state = @state_manager.instance_variable_get(:@states).last
+      if current_state.is_a?(Game::States::MapExplorationState)
+        Engine::Core::DebugManager.draw(self, current_state.player, current_state.instance_variable_get(:@camera))
+      end
+    end
   end
 
   def button_down(id)
-    @state_manager.button_down(id)
+    if id == Gosu::KB_F3
+      Engine::Core::DebugManager.toggle
+    else
+      @state_manager.button_down(id)
+    end
   end
 end
 
