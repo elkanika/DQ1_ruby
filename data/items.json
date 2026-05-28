@@ -1,0 +1,6 @@
+[
+  { "id": "HERB", "name": "Herb", "type": "consumable", "effect": "heal", "power": 30, "price": 24 },
+  { "id": "TORCH", "name": "Torch", "type": "consumable", "effect": "light", "power": 0, "price": 8 },
+  { "id": "WINGS", "name": "Wings", "type": "consumable", "effect": "warp", "power": 0, "price": 24 },
+  { "id": "DRAGON_SCALE", "name": "Dragon's Scale", "type": "equip", "effect": "defense", "power": 2, "price": 20 }
+]

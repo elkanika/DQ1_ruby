@@ -1,0 +1,6 @@
+[
+  { "level": 1, "exp_required": 0, "max_hp": 15, "max_mp": 0, "strength": 4, "agility": 4, "spell_id": null },
+  { "level": 2, "exp_required": 7, "max_hp": 22, "max_mp": 0, "strength": 5, "agility": 4, "spell_id": null },
+  { "level": 3, "exp_required": 23, "max_hp": 24, "max_mp": 5, "strength": 7, "agility": 5, "spell_id": "HEAL" },
+  { "level": 4, "exp_required": 47, "max_hp": 31, "max_mp": 16, "strength": 7, "agility": 7, "spell_id": "HURT" }
+]

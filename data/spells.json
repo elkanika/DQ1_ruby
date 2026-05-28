@@ -1,0 +1,5 @@
+[
+  { "id": "HEAL", "name": "HEAL", "mp_cost": 3, "type": "healing", "power": 15, "bitmask": 1 },
+  { "id": "HURT", "name": "HURT", "mp_cost": 2, "type": "damage", "power": 10, "bitmask": 2 },
+  { "id": "SLEEP", "name": "SLEEP", "mp_cost": 2, "type": "status", "power": 0, "bitmask": 4 }
+]

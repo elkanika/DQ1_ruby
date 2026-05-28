@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Slime",
+    "strength": 5,
+    "agility": 3,
+    "max_hp": 3,
+    "sleep_resist": 0,
+    "stopspell_resist": 15,
+    "hurt_resist": 0,
+    "evasion": 0,
+    "experience": 1,
+    "gold": 1,
+    "pattern": 0
+  },
+  {
+    "id": 2,
+    "name": "Red Slime",
+    "strength": 7,
+    "agility": 3,
+    "max_hp": 4,
+    "sleep_resist": 0,
+    "stopspell_resist": 15,
+    "hurt_resist": 0,
+    "evasion": 0,
+    "experience": 2,
+    "gold": 2,
+    "pattern": 0
+  },
+  {
+    "id": 3,
+    "name": "Drakee",
+    "strength": 9,
+    "agility": 6,
+    "max_hp": 6,
+    "sleep_resist": 0,
+    "stopspell_resist": 15,
+    "hurt_resist": 0,
+    "evasion": 0,
+    "experience": 3,
+    "gold": 2,
+    "pattern": 0
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "id": 1,
+    "map_id": 4,
+    "map_name": "Tantegel Castle",
+    "x": 1,
+    "y": 13,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 2,
+    "map_id": 4,
+    "map_name": "Tantegel Castle",
+    "x": 1,
+    "y": 15,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 3,
+    "map_id": 4,
+    "map_name": "Tantegel Castle",
+    "x": 2,
+    "y": 14,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 4,
+    "map_id": 4,
+    "map_name": "Tantegel Castle",
+    "x": 3,
+    "y": 15,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 5,
+    "map_id": 5,
+    "map_name": "Throne Room",
+    "x": 4,
+    "y": 4,
+    "reward_type": "gold",
+    "reward_value": 120
+  },
+  {
+    "id": 6,
+    "map_id": 5,
+    "map_name": "Throne Room",
+    "x": 5,
+    "y": 4,
+    "reward_type": "item",
+    "reward_value": "TORCH"
+  },
+  {
+    "id": 7,
+    "map_id": 5,
+    "map_name": "Throne Room",
+    "x": 6,
+    "y": 1,
+    "reward_type": "item",
+    "reward_value": "MAGIC_KEY"
+  },
+  {
+    "id": 8,
+    "map_id": 11,
+    "map_name": "Map B",
+    "x": 24,
+    "y": 23,
+    "reward_type": "item",
+    "reward_value": "WINGS"
+  },
+  {
+    "id": 9,
+    "map_id": 9,
+    "map_name": "Map 9",
+    "x": 8,
+    "y": 5,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 10,
+    "map_id": 9,
+    "map_name": "Map 9",
+    "x": 8,
+    "y": 6,
+    "reward_type": "item",
+    "reward_value": "HERB"
+  },
+  {
+    "id": 11,
+    "map_id": 9,
+    "map_name": "Map 9",
+    "x": 9,
+    "y": 5,
+    "reward_type": "item",
+    "reward_value": "TORCH"
+  },
+  {
+    "id": 12,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 11,
+    "y": 11,
+    "reward_type": "item",
+    "reward_value": "HERB"
+  },
+  {
+    "id": 13,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 11,
+    "y": 12,
+    "reward_type": "gold",
+    "reward_value": 600
+  },
+  {
+    "id": 14,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 11,
+    "y": 13,
+    "reward_type": "item",
+    "reward_value": "WINGS"
+  },
+  {
+    "id": 15,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 12,
+    "y": 12,
+    "reward_type": "item",
+    "reward_value": "MAGIC_KEY"
+  },
+  {
+    "id": 16,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 12,
+    "y": 13,
+    "reward_type": "item",
+    "reward_value": "CURSED_BELT"
+  },
+  {
+    "id": 17,
+    "map_id": 6,
+    "map_name": "Dragonlord's Lair",
+    "x": 13,
+    "y": 13,
+    "reward_type": "item",
+    "reward_value": "HERB"
+  },
+  {
+    "id": 18,
+    "map_id": 12,
+    "map_name": "Map C",
+    "x": 4,
+    "y": 5,
+    "reward_type": "item",
+    "reward_value": "STONES_OF_SUNLIGHT"
+  },
+  {
+    "id": 19,
+    "map_id": 13,
+    "map_name": "Map D",
+    "x": 3,
+    "y": 4,
+    "reward_type": "item",
+    "reward_value": "STAFF_OF_RAIN"
+  },
+  {
+    "id": 20,
+    "map_id": 24,
+    "map_name": "Map 18",
+    "x": 11,
+    "y": 0,
+    "reward_type": "item",
+    "reward_value": "HERB"
+  },
+  {
+    "id": 21,
+    "map_id": 24,
+    "map_name": "Map 18",
+    "x": 12,
+    "y": 0,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 22,
+    "map_id": 24,
+    "map_name": "Map 18",
+    "x": 13,
+    "y": 0,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 23,
+    "map_id": 26,
+    "map_name": "Map 1A",
+    "x": 1,
+    "y": 1,
+    "reward_type": "item",
+    "reward_value": "CURSED_BELT"
+  },
+  {
+    "id": 24,
+    "map_id": 26,
+    "map_name": "Map 1A",
+    "x": 13,
+    "y": 6,
+    "reward_type": "item",
+    "reward_value": "SILVER_HARP"
+  },
+  {
+    "id": 25,
+    "map_id": 16,
+    "map_name": "Map 10",
+    "x": 5,
+    "y": 5,
+    "reward_type": "item",
+    "reward_value": "ERDRICKS_SWORD"
+  },
+  {
+    "id": 26,
+    "map_id": 23,
+    "map_name": "Map 17",
+    "x": 1,
+    "y": 6,
+    "reward_type": "gold",
+    "reward_value": 107
+  },
+  {
+    "id": 27,
+    "map_id": 23,
+    "map_name": "Map 17",
+    "x": 3,
+    "y": 2,
+    "reward_type": "item",
+    "reward_value": "TORCH"
+  },
+  {
+    "id": 28,
+    "map_id": 23,
+    "map_name": "Map 17",
+    "x": 2,
+    "y": 2,
+    "reward_type": "item",
+    "reward_value": "FIGHTERS_RING"
+  },
+  {
+    "id": 29,
+    "map_id": 23,
+    "map_name": "Map 17",
+    "x": 10,
+    "y": 9,
+    "reward_type": "gold",
+    "reward_value": 10
+  },
+  {
+    "id": 30,
+    "map_id": 22,
+    "map_name": "Map 16",
+    "x": 13,
+    "y": 5,
+    "reward_type": "item",
+    "reward_value": "HERB"
+  },
+  {
+    "id": 31,
+    "map_id": 29,
+    "map_name": "Map 1D",
+    "x": 9,
+    "y": 3,
+    "reward_type": "unknown",
+    "reward_value": 23
+  }
+]
