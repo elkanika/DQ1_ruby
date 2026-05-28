@@ -3,9 +3,9 @@ require 'gosu'
 # Carga de la arquitectura base del motor
 require_relative 'lib/engine/core/asset_manager'
 require_relative 'lib/engine/core/audio_manager'
+require_relative 'lib/engine/game_state'
 require_relative 'lib/engine/graphics/camera'
 require_relative 'lib/engine/graphics/fade_transition_state'
-require_relative 'lib/engine/game_state'
 require_relative 'lib/engine/state_manager'
 
 # Carga de la base de datos, sesión y modelos
